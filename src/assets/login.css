@@ -1,0 +1,228 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FONDO */
+
+.app-login {
+  min-height: 100vh;
+
+  background-image: url('/public/fondo-EPLog.png');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+/* LOGO */
+
+.logo-login {
+  position: absolute;
+
+  top: 20px;
+  left: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: white;
+}
+
+.logo-login img {
+  width: 50px;
+}
+
+.logo-login h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* CENTRADO */
+
+.contenido-centrado {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* CARD */
+
+.card-login {
+  width: 420px;
+
+  background: rgba(50, 95, 155, 0.35);
+
+  backdrop-filter: blur(12px);
+
+  border: 2px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  position: relative;
+
+  color: white;
+}
+
+/* BOTON VOLVER */
+
+.btn-volver {
+  position: absolute;
+
+  top: 15px;
+  right: 15px;
+}
+
+.btn-volver img {
+  width: 28px;
+}
+
+/* TITULO */
+
+.card-login h1 {
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  font-size: 2.5rem;
+}
+
+/* CAMPOS */
+
+.campo {
+  margin-bottom: 25px;
+}
+
+.campo label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+
+  background: transparent;
+
+  border: none;
+
+  border-bottom: 1px solid white;
+
+  padding: 10px 0;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.campo input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.campo input:focus {
+  outline: none;
+}
+
+/* PASSWORD */
+
+.password-container {
+  position: relative;
+}
+
+.icon-eye {
+  position: absolute;
+
+  right: 0;
+  top: 10px;
+
+  width: 20px;
+
+  cursor: pointer;
+}
+
+/* NOTAS */
+
+.nota {
+  font-size: 11px;
+
+  margin-top: -10px;
+
+  opacity: 0.9;
+}
+
+.nota-centro {
+  text-align: center;
+
+  margin-top: 15px;
+
+  font-size: 12px;
+}
+
+.nota-centro a {
+  color: white;
+
+  font-weight: bold;
+
+  text-decoration: none;
+}
+
+/* BOTON */
+
+.btn-login {
+  display: block;
+
+  width: 180px;
+
+  margin: 25px auto 0;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #00d4a3;
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+  .card-login {
+    width: 95%;
+    padding: 25px;
+  }
+
+  .card-login h1 {
+    font-size: 2rem;
+  }
+
+  .logo-login h2 {
+    font-size: 1.5rem;
+  }
+}

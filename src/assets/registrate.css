@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-registro {
+  min-height: 100vh;
+
+  background-image: url('/public/fondo-EPLog.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+/* Logo */
+
+.logo-login {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: white;
+}
+
+.logo-login img {
+  width: 50px;
+}
+
+.logo-login h2 {
+  font-size: 2rem;
+}
+
+/* Centrado */
+
+.contenido-centrado {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* Card */
+
+.card-registro {
+  width: 450px;
+
+  background: rgba(50, 95, 155, 0.35);
+
+  backdrop-filter: blur(12px);
+
+  border: 2px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  position: relative;
+
+  color: white;
+}
+
+/* Volver */
+
+.btn-volver {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.btn-volver img {
+  width: 28px;
+}
+
+/* Titulo */
+
+.card-registro h1 {
+  text-align: center;
+
+  margin-bottom: 30px;
+
+  font-size: 2.5rem;
+}
+
+/* Campos */
+
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+
+  background: transparent;
+
+  border: none;
+  border-bottom: 1px solid white;
+
+  color: white;
+
+  padding: 10px 0;
+}
+
+.campo input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.campo input:focus {
+  outline: none;
+}
+
+.password-container {
+  position: relative;
+}
+
+.icon-eye {
+  position: absolute;
+  right: 0;
+  top: 10px;
+
+  width: 20px;
+}
+
+/* Nota */
+
+.nota {
+  font-size: 11px;
+  margin-top: -5px;
+}
+
+/* Botón */
+
+.btn-registro {
+  width: 180px;
+
+  display: block;
+  margin: 25px auto;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #4f8cff;
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+/* Link */
+
+.nota-centro {
+  text-align: center;
+  font-size: 12px;
+}
+
+.nota-centro a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+  .card-registro {
+    width: 95%;
+    padding: 25px;
+  }
+
+  .card-registro h1 {
+    font-size: 2rem;
+  }
+}

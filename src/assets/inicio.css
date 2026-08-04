@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.inicio-container {
+  min-height: 100vh;
+
+  background-image: url('/fondo-EPLog.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.header-inicio {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.btn-registro {
+  border: none;
+  background: #4f8cff;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-login {
+  border: none;
+  background: #14d48b;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.btn-empezar {
+  background: #ff9d23;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.botones-info {
+  margin-top: 80px;
+  display: flex;
+  gap: 50px;
+}
+
+.btn-beneficios,
+.btn-guia,
+.btn-funciona {
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 18px 40px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn-beneficios {
+  background: #2363c8;
+}
+
+.btn-guia {
+  background: #7359d9;
+}
+
+.btn-funciona {
+  background: #69b126;
+}
+
+/* MODAL */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-card {
+  width: 450px;
+  background: white;
+  color: #222;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.modal-card h2 {
+  margin-bottom: 20px;
+}
+
+.modal-card ul {
+  padding-left: 20px;
+}
+
+.modal-card li {
+  margin-bottom: 10px;
+}
+
+.btn-cerrar {
+  margin-top: 20px;
+  width: 100%;
+  border: none;
+  background: #2363c8;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-inicio {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+
+  padding: 12px 24px;
+  border-radius: 15px;
+}
+
+.menu-inicio a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu-inicio a:hover {
+  color: #d7e8ff;
+}
+
+.btn-logout {
+  border: none;
+  background: none;
+  color: white;
+  font-size: 1.6rem;
+  cursor: pointer;
+}

@@ -1,0 +1,41 @@
+<script setup lang="ts">
+import Sidebar from '@/components/Sidebar.vue'
+import Topbar from '@/components/Topbar.vue'
+import FooterDashboard from '@/components/FooterDashboard.vue'
+</script>
+
+<template>
+  <div class="layout">
+    <Sidebar />
+    <main class="contenido">
+      <Topbar titulo="CURSOS" />
+      <div class="cursos-grid">
+        <div class="curso-card card-naranja">
+          <div class="card-interna">
+            <h3>🧩 Lógica de Programación<br />Grado Décimo</h3>
+
+            <p>Crea soluciones organizando ideas y procesos.</p>
+
+            <button class="btn-naranja" @click="entrarCurso('Décimo')">Entrar</button>
+          </div>
+        </div>
+
+        <div class="curso-card card-morado">
+          <div class="card-interna">
+            <h3>🧩 Lógica de Programación<br />Grado Undécimo</h3>
+
+            <p>Crea soluciones organizando ideas y procesos.</p>
+
+            <button class="btn-morado" @click="entrarCurso('Undécimo')">Entrar</button>
+          </div>
+        </div>
+      </div>
+
+      <FooterDashboard />
+    </main>
+  </div>
+</template>
+
+<style>
+@import '/src/assets/cursos.css';
+</style>
