@@ -61,7 +61,7 @@
 }
 
 .menu-cursosNavbar .activo {
-  background: #5f8fff;
+  background: rgb(95, 143, 255, 0.3);
   padding: 8px 14px;
   border-radius: 10px;
 }

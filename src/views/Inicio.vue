@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Footer from '@/components/footerLanding.vue'
+import FooterInicio from '@/components/footerInicio.vue'
 
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
@@ -34,15 +34,10 @@ const cerrarSesion = () => {
 
       <nav class="menu-inicio">
         <router-link to="/inicio">Inicio</router-link>
-
         <router-link to="/cursos">Cursos</router-link>
-
         <router-link to="/recursos">Recursos</router-link>
-
         <router-link to="/progreso">Progreso</router-link>
-
         <router-link to="/perfil">Perfil</router-link>
-
         <button class="btn-logout" @click="cerrarSesion">↪</button>
       </nav>
     </header>
@@ -100,7 +95,7 @@ const cerrarSesion = () => {
         <button class="btn-cerrar" @click="cerrarModal">Cerrar</button>
       </div>
     </div>
-    <Footer />
+    <FooterInicio />
   </div>
 </template>
 

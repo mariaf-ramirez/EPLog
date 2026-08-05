@@ -13,9 +13,9 @@
 
       <div class="enlaces">
         <h4>Enlaces útiles</h4>
-        <router-link to="/inicio"><p>Inicio</p></router-link>
-        <router-link to="/cursos"><p>Cursos</p></router-link>
-        <router-link to="/recursos"><p>Recursos</p></router-link>
+        <router-link to="/landing"><p>Inicio</p></router-link>
+        <router-link to="/cursosNavbar"><p>Cursos</p></router-link>
+        <router-link to="/recursosNavbar"><p>Recursos</p></router-link>
         <router-link to="/login"><p>Iniciar Sesión</p></router-link>
       </div>
 

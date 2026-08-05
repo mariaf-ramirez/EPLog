@@ -194,6 +194,12 @@ nav a {
   color: #d7e8ff;
 }
 
+.menu-landing .activo {
+  background: rgb(95, 143, 255, 0.3);
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
 .btn-logout {
   border: none;
   background: none;

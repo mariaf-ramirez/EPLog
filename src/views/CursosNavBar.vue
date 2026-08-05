@@ -12,7 +12,7 @@ import Footer from '@/components/footerLanding.vue'
 
       <nav class="menu-cursosNavbar">
         <router-link to="/landing">Inicio</router-link>
-        <router-link to="/cursosNavbar"  class="activo">Cursos</router-link>
+        <router-link to="/cursosNavbar" class="activo">Cursos</router-link>
         <router-link to="/recursosNavbar">Recursos</router-link>
 
         <button class="btn-login-cursosNavbar">

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Footer from '@/components/footerLanding.vue'
+import FooterLanding from '@/components/footerLanding.vue'
 
 import { ref } from 'vue'
 
@@ -23,7 +23,7 @@ const cerrarModal = () => {
       </div>
 
       <nav class="menu-landing">
-        <router-link to="/">Inicio</router-link>
+        <router-link to="/landing" class="activo">Inicio</router-link>
         <router-link to="/cursosNavbar">Cursos</router-link>
         <router-link to="/recursosNavbar">Recursos</router-link>
 
@@ -93,7 +93,7 @@ const cerrarModal = () => {
       </div>
     </div>
 
-    <Footer />
+    <FooterLanding />
   </div>
 </template>
 
