@@ -43,13 +43,21 @@
 
 <style scoped>
 .sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
   width: 250px;
   height: 100vh;
+
   background: #2d56a7;
   color: white;
+
   display: flex;
   flex-direction: column;
+
   box-shadow: 3px 0 10px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
 }
 
 /* Logo */
@@ -71,7 +79,7 @@
   font-weight: bold;
 }
 
-/* Menú */
+/* Título */
 
 .menu-title {
   margin: 20px 25px 15px;
@@ -84,6 +92,7 @@
 nav {
   display: flex;
   flex-direction: column;
+  flex: 1;
 }
 
 /* Links */
@@ -100,6 +109,7 @@ nav a {
   text-decoration: none;
 
   transition: 0.25s ease;
+  box-sizing: border-box;
 }
 
 /* Hover */
