@@ -32,11 +32,14 @@
 
 .cursos-grid {
   display: flex;
+  flex: 1;
   gap: 50px;
 
   padding: 40px;
 
   flex-wrap: wrap;
+
+  align-items: flex-start;
 }
 
 .curso-card {
@@ -111,9 +114,7 @@
   background: #7057d7;
 }
 
-/* FOOTER AZUL */
-
-.barra-inferior {
+.footer-dashboard {
   margin-top: auto;
 
   background: #3472c9;
