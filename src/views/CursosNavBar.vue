@@ -43,32 +43,32 @@ import Footer from '@/components/footerLanding.vue'
     <section class="cursos">
       <div class="curso">
         <img src="/public/imgCursos1.png" />
-        <h3>Algoritmos</h3>
-        <p>Aprende a resolver problemas paso a paso.</p>
+        <h3>Aprende paso a paso</h3>
+        <p>Lecciones claras y sencillas que te guian desde lo básico hasta lo avanzado.</p>
       </div>
 
       <div class="curso">
         <img src="/public/imgCursos2.png" />
-        <h3>Variables</h3>
-        <p>Guarda y manipula información.</p>
+        <h3>Actividades interactivas</h3>
+        <p>Pon en práctica lo que aprendes con ejercicios dinámicos y entretenidos.</p>
       </div>
 
       <div class="curso">
         <img src="/public/imgCursos3.png" />
-        <h3>Condicionales</h3>
-        <p>Toma decisiones con if y else.</p>
+        <h3>Retos y logros</h3>
+        <p>Supera desafíos, gana experiencia y desbloquea logros.</p>
       </div>
 
       <div class="curso">
         <img src="/public/imgCursos4.png" />
-        <h3>Ciclos</h3>
-        <p>Automatiza tareas repetitivas.</p>
+        <h3>Acompañamiento con IA</h3>
+        <p>Obtén ayuda inteligente cuando tengas dudas y sigue aprendiendo.</p>
       </div>
 
       <div class="curso">
         <img src="/public/imgCursos5.png" />
-        <h3>Funciones</h3>
-        <p>Organiza mejor tu código.</p>
+        <h3>Sigue tu progreso</h3>
+        <p>Visualiza tu avance y continua desde donde lo dejaste.</p>
       </div>
     </section>
 
