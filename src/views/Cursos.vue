@@ -12,7 +12,13 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
       <div class="cursos-grid">
         <div class="curso-card card-naranja">
           <div class="card-interna">
-            <h3>🧩 Lógica de Programación<br />Grado Décimo</h3>
+            <h3 class="titulo-curso">
+              <i class="fa-solid fa-puzzle-piece"></i>
+              <div>
+                Lógica de Programación <br />
+                Grado Décimo
+              </div>
+            </h3>
 
             <p>Crea soluciones organizando ideas y procesos.</p>
 
@@ -22,7 +28,13 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
 
         <div class="curso-card card-morado">
           <div class="card-interna">
-            <h3>🧩 Lógica de Programación<br />Grado Undécimo</h3>
+            <h3 class="titulo-curso">
+              <i class="fa-solid fa-puzzle-piece"></i>
+              <div>
+                Lógica de Programación <br />
+                Grado Undécimo
+              </div>
+            </h3>
 
             <p>Crea soluciones organizando ideas y procesos.</p>
 

@@ -40,7 +40,6 @@
 }
 
 .curso-card {
-  width: 260px;
   border-radius: 16px;
   padding: 12px;
 }
@@ -67,6 +66,27 @@
 .curso-card p {
   color: #666;
   margin-bottom: 18px;
+}
+
+.titulo-curso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 18px;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 15px;
+}
+
+.titulo-curso i {
+  font-size: 28px;
+  color: #7dc526;
+  min-width: 30px;
+}
+
+.titulo-curso div {
+  line-height: 1.4;
 }
 
 .btn-naranja,
