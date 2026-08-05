@@ -37,38 +37,38 @@ import Footer from '@/components/footerLanding.vue'
 
     <!-- TARJETAS -->
 
-    <section class="recursos-grid">
-      <div class="recurso-card">
+    <section class="recursosNavbar-grid">
+      <div class="recursoNavbar-card">
         <img src="/public/imgRecursos1.png" />
         <h3>Guías ilustradas</h3>
         <p>Explicaciones claras y visuales para comprender mejor cada tema.</p>
       </div>
 
-      <div class="recurso-card">
+      <div class="recursoNavbar-card">
         <img src="/public/imgRecursos2.png" />
         <h3>Ejemplos interactivos</h3>
         <p>Observa cómo se resuelven problemas paso a paso con ejemplos prácticos.</p>
       </div>
 
-      <div class="recurso-card">
+      <div class="recursoNavbar-card">
         <img src="/public/imgRecursos3.png" />
         <h3>Material de apoyo</h3>
         <p>Videos y recursos visuales que facilitan tu aprendizaje.</p>
       </div>
 
-      <div class="recurso-card">
+      <div class="recursoNavbar-card">
         <img src="/public/imgRecursos4.png" />
         <h3>Ejercicios prácticos</h3>
         <p>Actividades diseñadas para poner a prueba tu lógica y habilidades.</p>
       </div>
 
-      <div class="recurso-card">
+      <div class="recursoNavbar-card">
         <img src="/public/imgRecursos5.png" />
         <h3>Asistente inteligente</h3>
         <p>Obtén orientación y respuestas a tus dudas cuando lo necesites.</p>
       </div>
 
-      <div class="recurso-card">
+      <div class="recursoNavbar-card">
         <img src="/public/imgRecursos6.png" />
         <h3>Plantillas y herramientas</h3>
         <p>Recursos listos para usar que te ayudan a organizar tus ideas.</p>
