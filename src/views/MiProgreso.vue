@@ -8,7 +8,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
   <div class="layout">
     <Sidebar />
 
-    <main class="contenido">
+    <main class="contenido-miProgreso">
       <Topbar titulo="MI PROGRESO" />
 
       <section class="progreso-content">
@@ -26,7 +26,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
           <h2>Criterios:</h2>
 
           <div class="criterio">
-            <div class="icono verde">⭐</div>
+            <div class="icono ico-verde">⭐</div>
 
             <p>
               <strong>Logros alcanzados:</strong>
@@ -35,7 +35,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
           </div>
 
           <div class="criterio">
-            <div class="icono azul">🏅</div>
+            <div class="icono ico-azul">🏅</div>
 
             <p>
               <strong>Nivel de práctica:</strong>
@@ -44,7 +44,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
           </div>
 
           <div class="criterio">
-            <div class="icono morado">🎯</div>
+            <div class="icono ico-morado">🎯</div>
 
             <p>
               <strong>Próxima meta:</strong>
