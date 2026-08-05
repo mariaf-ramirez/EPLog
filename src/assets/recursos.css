@@ -91,17 +91,38 @@
   padding: 25px;
   min-height: 160px;
   border: 12px solid;
+  transition: 0.3s ease; /* 🔥 animación suave */
 }
 
+.card:hover {
+  transform: translateY(-5px); /* efecto elevación */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* TITULO + ICONO */
+
 .card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
   margin-bottom: 15px;
   color: #222;
+  font-size: 18px;
 }
+
+.card h3 i {
+  font-size: 22px;
+}
+
+/* TEXTO */
 
 .card p {
   color: #666;
   margin-bottom: 20px;
 }
+
+/* BOTON */
 
 .card button {
   width: 110px;
@@ -113,7 +134,7 @@
   font-weight: 600;
 }
 
-/* COLORES */
+/* COLORES + ICONOS */
 
 .naranja {
   border-color: #fdf0e6;
@@ -121,6 +142,10 @@
 
 .naranja button {
   background: #ff962f;
+}
+
+.naranja i {
+  color: #ff962f;
 }
 
 .morado {
@@ -131,12 +156,20 @@
   background: #7560d4;
 }
 
+.morado i {
+  color: #7560d4;
+}
+
 .verde {
   border-color: #edf5e5;
 }
 
 .verde button {
   background: #69b127;
+}
+
+.verde i {
+  color: #69b127;
 }
 
 .azul {
@@ -147,9 +180,13 @@
   background: #3d82f5;
 }
 
+.azul i {
+  color: #3d82f5;
+}
+
 /* FOOTER */
 
-.footer-progreso {
+.footer-dashboard {
   margin-top: auto;
   background: #3470c9;
   color: white;
