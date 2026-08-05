@@ -8,7 +8,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
   <div class="layout">
     <Sidebar />
 
-    <main class="contenido">
+    <main class="contenido-recursos">
       <Topbar titulo="RECURSOS" />
 
       <section class="recursos-grid">
