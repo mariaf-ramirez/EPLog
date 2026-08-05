@@ -97,6 +97,12 @@ nav a {
   cursor: pointer;
 }
 
+.btn-empezar a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
 .botones-info {
   margin-top: 80px;
   display: flex;

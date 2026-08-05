@@ -45,10 +45,11 @@ const cerrarSesion = () => {
     <!-- HERO -->
     <section class="hero">
       <h1>Aprende Lógica de Programación</h1>
-
       <h2>Jugando, Practicando y Descubriendo</h2>
 
-      <button class="btn-empezar">¡Empezar Ahora!</button>
+      <button class="btn-empezar">
+        <router-link to="/cursos">¡Empezar Ahora!</router-link>
+      </button>
 
       <div class="botones-info">
         <button class="btn-beneficios" @click="abrirModal('beneficios')">Beneficios</button>
