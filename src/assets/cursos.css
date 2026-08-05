@@ -5,11 +5,14 @@
 }
 
 .layout {
+  display: flex;
   min-height: 100vh;
   background: #f7f7f7;
 }
 
-.contenido {
+.contenido-cursos {
+  margin-left: 250px;
+  width: calc(100% - 250px);
   min-height: 100vh;
   display: flex;
   flex-direction: column;

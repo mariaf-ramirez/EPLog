@@ -7,7 +7,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
 <template>
   <div class="layout">
     <Sidebar />
-    <main class="contenido">
+    <main class="contenido-cursos">
       <Topbar titulo="CURSOS" />
       <div class="cursos-grid">
         <div class="curso-card card-naranja">
