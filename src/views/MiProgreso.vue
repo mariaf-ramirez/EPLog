@@ -1,7 +1,10 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import Sidebar from '@/components/Sidebar.vue'
 import Topbar from '@/components/Topbar.vue'
 import FooterDashboard from '@/components/FooterDashboard.vue'
+
+const progreso = ref(0)
 </script>
 
 <template>
@@ -27,7 +30,6 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
 
           <div class="criterio">
             <div class="icono ico-verde">⭐</div>
-
             <p>
               <strong>Logros alcanzados:</strong>
               “Has completado 5 de 12 temas”.
@@ -36,7 +38,6 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
 
           <div class="criterio">
             <div class="icono ico-azul">🏅</div>
-
             <p>
               <strong>Nivel de práctica:</strong>
               “Has resuelto 20 ejercicios prácticos”.
@@ -45,7 +46,6 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
 
           <div class="criterio">
             <div class="icono ico-morado">🎯</div>
-
             <p>
               <strong>Próxima meta:</strong>
               “Completar el tema de Condicionales”.
