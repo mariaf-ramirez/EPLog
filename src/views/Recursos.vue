@@ -59,5 +59,5 @@ const abrirRecurso = (tipo: string) => {
 </template>
 
 <style>
-@import '/src/assets/recursos.css';
+@import '@/assets/recursos.css';
 </style>

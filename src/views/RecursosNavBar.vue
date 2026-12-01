@@ -80,5 +80,5 @@ import Footer from '@/components/footerLanding.vue'
 </template>
 
 <style>
-@import '/src/assets/recursosNavbar.css';
+@import '@/assets/recursosNavbar.css';
 </style>

@@ -50,5 +50,5 @@ const router = useRouter()
 </template>
 
 <style>
-@import '/src/assets/login.css';
+@import '@/assets/login.css';
 </style>

@@ -77,5 +77,5 @@ import Footer from '@/components/footerLanding.vue'
 </template>
 
 <style>
-@import '/src/assets/cursosNavbar.css';
+@import '@/assets/cursosNavbar.css';
 </style>

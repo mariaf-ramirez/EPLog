@@ -98,5 +98,5 @@ const cerrarModal = () => {
 </template>
 
 <style>
-@import '/src/assets/landing.css';
+@import '@/assets/landing.css';
 </style>

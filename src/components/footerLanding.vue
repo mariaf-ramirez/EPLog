@@ -41,5 +41,5 @@
 </template>
 
 <style>
-@import '/src/assets/footerLanding.css';
+@import '@/assets/footerLanding.css';
 </style>

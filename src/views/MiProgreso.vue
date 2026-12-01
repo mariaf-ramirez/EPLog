@@ -60,5 +60,5 @@ const progreso = ref(0)
 </template>
 
 <style>
-@import '/src/assets/progreso.css';
+@import '@/assets/progreso.css';
 </style>

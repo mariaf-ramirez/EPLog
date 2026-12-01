@@ -101,5 +101,5 @@ const cerrarSesion = () => {
 </template>
 
 <style>
-@import '/src/assets/inicio.css';
+@import '@/assets/inicio.css';
 </style>

@@ -54,5 +54,5 @@ const entrarCurso = (grado: string) => {
 </template>
 
 <style>
-@import '/src/assets/cursos.css';
+@import '@/assets/cursos.css';
 </style>
