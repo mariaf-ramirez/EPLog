@@ -43,7 +43,9 @@ const router = useRouter()
           <router-link to="/registrate"> Regístrate </router-link>
         </p>
 
-        <button class="btn-login">INICIAR SESIÓN</button>
+        <button class="btn-login">
+          <router-link to="/registrate"> INICIAR SESIÓN </router-link>
+        </button>
       </div>
     </div>
   </div>
