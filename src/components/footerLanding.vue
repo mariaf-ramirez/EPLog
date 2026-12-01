@@ -16,7 +16,7 @@
         <router-link to="/landing"><p>Inicio</p></router-link>
         <router-link to="/cursosNavbar"><p>Cursos</p></router-link>
         <router-link to="/recursosNavbar"><p>Recursos</p></router-link>
-        <router-link to="/login"><p>Iniciar Sesión</p></router-link>
+        <router-link to="/login"><p>Cerrar Sesión</p></router-link>
       </div>
 
       <div class="contacto">
