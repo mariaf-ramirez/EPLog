@@ -23,16 +23,18 @@
       <div class="contacto">
         <h4>Contacto</h4>
 
-        <p>info.eplog@gmail.com</p>
+        <p>eplog.oficial@gmail.com</p>
 
         <div class="red-social">
           <img src="/youtube.png" alt="YouTube" />
-          <a href="https://youtube.com" target="_blank">YouTube</a>
+          <a href="https://youtube.com/@eplog-2026?si=hItlLFA7J-JB5rku" target="_blank">YouTube</a>
         </div>
 
         <div class="red-social">
           <img src="/github.png" alt="GitHub" />
-          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="https://github.com/mariaf-ramirez/Ejercicios-pr-cticos---EPLog" target="_blank"
+            >GitHub</a
+          >
         </div>
       </div>
     </div>
