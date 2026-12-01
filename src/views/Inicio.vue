@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import FooterInicio from '@/components/footerInicio.vue'
+import FooterInicio from '@/components/FooterInicio.vue'
 
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
