@@ -2,6 +2,10 @@
 import Sidebar from '@/components/Sidebar.vue'
 import Topbar from '@/components/Topbar.vue'
 import FooterDashboard from '@/components/FooterDashboard.vue'
+
+const entrarCurso = (grado: string) => {
+  window.alert(`El contenido del curso de grado ${grado} estará disponible próximamente.`)
+}
 </script>
 
 <template>
@@ -9,6 +13,7 @@ import FooterDashboard from '@/components/FooterDashboard.vue'
     <Sidebar />
     <main class="contenido-cursos">
       <Topbar titulo="CURSOS" />
+
       <div class="cursos-grid">
         <div class="curso-card card-naranja">
           <div class="card-interna">
