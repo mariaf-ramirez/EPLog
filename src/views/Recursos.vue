@@ -2,6 +2,10 @@
 import Sidebar from '@/components/Sidebar.vue'
 import Topbar from '@/components/Topbar.vue'
 import FooterDashboard from '@/components/FooterDashboard.vue'
+
+const abrirRecurso = (tipo: string) => {
+  window.alert(`La sección de ${tipo} estará disponible próximamente.`)
+}
 </script>
 
 <template>
